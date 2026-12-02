@@ -1,0 +1,566 @@
+{
+  "name": "Malaysia",
+  "slug": "malaysia",
+  "iso2": "MY",
+  "accent": "#CC0001",
+  "capital": "Kuala Lumpur",
+  "officialName": "Malaysia",
+  "tagline": "Putrajaya desks for MOH, MOE, and the Inland Revenue Board",
+  "population": "≈34 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Malay",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Ministry of Health clinic steps kept separate from the Ministry of Education",
+    "Inland Revenue Board filings pointed at the Ministry of Finance",
+    "State, district, and mukim routing, including Sabah and Sarawak"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "higher-education",
+    "finance",
+    "home-affairs",
+    "human-resources"
+  ],
+  "nationalFocus": "Sending MyKad, public-clinic, and LHDN tax files to the Putrajaya ministry that owns them.",
+  "geo": {
+    "levels": [
+      "State",
+      "District",
+      "Mukim"
+    ],
+    "regions": [
+      {
+        "name": "Selangor",
+        "districts": [
+          {
+            "name": "Petaling",
+            "areas": [
+              "Shah Alam",
+              "Petaling Jaya",
+              "Subang Jaya"
+            ]
+          },
+          {
+            "name": "Hulu Langat",
+            "areas": [
+              "Kajang",
+              "Ampang",
+              "Cheras"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Johor",
+        "districts": [
+          {
+            "name": "Johor Bahru",
+            "areas": [
+              "Johor Bahru",
+              "Tebrau",
+              "Pasir Gudang"
+            ]
+          },
+          {
+            "name": "Batu Pahat",
+            "areas": [
+              "Batu Pahat",
+              "Yong Peng",
+              "Ayer Hitam"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sabah",
+        "districts": [
+          {
+            "name": "Kota Kinabalu",
+            "areas": [
+              "Kota Kinabalu",
+              "Penampang",
+              "Inanam"
+            ]
+          },
+          {
+            "name": "Sandakan",
+            "areas": [
+              "Sandakan",
+              "Kinabatangan",
+              "Beluran"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sarawak",
+        "districts": [
+          {
+            "name": "Kuching",
+            "areas": [
+              "Kuching",
+              "Padungan",
+              "Petra Jaya"
+            ]
+          },
+          {
+            "name": "Miri",
+            "areas": [
+              "Miri",
+              "Lutong",
+              "Lambir"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Penang",
+        "districts": [
+          {
+            "name": "Timur Laut",
+            "areas": [
+              "George Town",
+              "Tanjung Tokong",
+              "Air Itam"
+            ]
+          },
+          {
+            "name": "Seberang Perai Tengah",
+            "areas": [
+              "Bukit Mertajam",
+              "Perai",
+              "Permatang Pauh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Perak",
+        "districts": [
+          {
+            "name": "Kinta",
+            "areas": [
+              "Ipoh",
+              "Batu Gajah",
+              "Simpang Pulai"
+            ]
+          },
+          {
+            "name": "Larut, Matang and Selama",
+            "areas": [
+              "Taiping",
+              "Kamunting",
+              "Simpang"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary constitutional monarchy. The Yang di-Pertuan Agong is head of state. The prime minister leads the Cabinet and must command the Dewan Rakyat.",
+  "executive": "King Ibrahim Iskandar is Yang di-Pertuan Agong. Prime Minister Anwar Ibrahim leads the Cabinet in Putrajaya. Verified 2 December 2026.",
+  "repoDescription": "Malaysia citizen desk for Prime Minister Anwar Ibrahim's Cabinet, the Ministry of Health, and the Inland Revenue Board in Putrajaya.",
+  "sources": [
+    "https://www.pmo.gov.my/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Malaysia"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs government hospitals and klinik kesihatan, and manages the public health programmes.",
+      "services": [
+        {
+          "name": "Klinik kesihatan visit",
+          "description": "A patient attends a government health clinic Residents of Malaysia file this with Ministry of Health."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A clinic refers a patient to a government hospital Residents of Malaysia file this with Ministry of Health."
+        },
+        {
+          "name": "MySejahtera health record",
+          "description": "A resident checks a vaccination or appointment record in MySejahtera Residents of Malaysia file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts Klinik kesihatan visit when the applicant lives outside the main city",
+        "A Hospital referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on MySejahtera health record after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Klinik kesihatan visit packet, matching the civil identity record.",
+        "Scan Hospital referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Klinik kesihatan visit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient attends a government health clinic Residents of Malaysia file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Klinik kesihatan visit form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Klinik kesihatan visit at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs national primary and secondary schools and the examinations syndicate.",
+      "services": [
+        {
+          "name": "National school place",
+          "description": "Parents seek a place in a sekolah kebangsaan or sekolah jenis kebangsaan Residents of Malaysia file this with Ministry of Education."
+        },
+        {
+          "name": "SPM result",
+          "description": "A candidate requests an SPM result slip Residents of Malaysia file this with Ministry of Education."
+        },
+        {
+          "name": "School transfer",
+          "description": "A pupil moving districts asks for a transfer Residents of Malaysia file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts National school place when the applicant lives outside the main city",
+        "A SPM result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the National school place packet, matching the civil identity record.",
+        "Scan SPM result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "National school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a sekolah kebangsaan or sekolah jenis kebangsaan Residents of Malaysia file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the National school place form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge National school place at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher-education",
+      "name": "Ministry of Higher Education",
+      "icon": "University",
+      "description": "Higher Education funds public universities and the student-loan channel through PTPTN.",
+      "services": [
+        {
+          "name": "UPU application",
+          "description": "School leavers apply through UPU for a public-university place Residents of Malaysia file this with Ministry of Higher Education."
+        },
+        {
+          "name": "PTPTN loan",
+          "description": "A student applies for a PTPTN education loan Residents of Malaysia file this with Ministry of Higher Education."
+        },
+        {
+          "name": "Degree scroll verification",
+          "description": "A graduate asks a university to verify a scroll Residents of Malaysia file this with Ministry of Higher Education."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts UPU application when the applicant lives outside the main city",
+        "A PTPTN loan file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Degree scroll verification after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the UPU application packet, matching the civil identity record.",
+        "Scan PTPTN loan supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "UPU application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "School leavers apply through UPU for a public-university place Residents of Malaysia file this with Ministry of Higher Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the UPU application form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge UPU application at Ministry of Higher Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance oversees the Inland Revenue Board and the Royal Malaysian Customs Department.",
+      "services": [
+        {
+          "name": "LHDN tax file",
+          "description": "A taxpayer opens or updates a file with the Inland Revenue Board Residents of Malaysia file this with Ministry of Finance."
+        },
+        {
+          "name": "e-Filing",
+          "description": "A resident files the annual return through e-Filing Residents of Malaysia file this with Ministry of Finance."
+        },
+        {
+          "name": "SST registration",
+          "description": "A business checks whether it must register for sales and service tax Residents of Malaysia file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts LHDN tax file when the applicant lives outside the main city",
+        "A e-Filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on SST registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the LHDN tax file packet, matching the civil identity record.",
+        "Scan e-Filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "LHDN tax file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A taxpayer opens or updates a file with the Inland Revenue Board Residents of Malaysia file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the LHDN tax file form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge LHDN tax file at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry of Home Affairs",
+      "icon": "Shield",
+      "description": "Home Affairs runs the National Registration Department, Immigration, and the police.",
+      "services": [
+        {
+          "name": "MyKad",
+          "description": "Citizens apply for or replace the MyKad identity card Residents of Malaysia file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Malaysian passport",
+          "description": "Citizens apply for a passport at Immigration Residents of Malaysia file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Birth certificate",
+          "description": "Parents register a birth at the National Registration Department Residents of Malaysia file this with Ministry of Home Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts MyKad when the applicant lives outside the main city",
+        "A Malaysian passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Birth certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the MyKad packet, matching the civil identity record.",
+        "Scan Malaysian passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "MyKad",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for or replace the MyKad identity card Residents of Malaysia file this with Ministry of Home Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the MyKad form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge MyKad at Ministry of Home Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "human-resources",
+      "name": "Ministry of Human Resources",
+      "icon": "HandHeart",
+      "description": "Human Resources oversees SOCSO, the labour department, and skills training Residents of Malaysia use Ministry of Human Resources for this work.",
+      "services": [
+        {
+          "name": "SOCSO claim",
+          "description": "A worker files a SOCSO social-security claim Residents of Malaysia file this with Ministry of Human Resources."
+        },
+        {
+          "name": "EPF statement pointer",
+          "description": "A worker is pointed to the EPF statement Residents of Malaysia file this with Ministry of Human Resources."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "A worker files a complaint at the labour office Residents of Malaysia file this with Ministry of Human Resources."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts SOCSO claim when the applicant lives outside the main city",
+        "A EPF statement pointer file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Labour complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the SOCSO claim packet, matching the civil identity record.",
+        "Scan EPF statement pointer supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "SOCSO claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A worker files a SOCSO social-security claim Residents of Malaysia file this with Ministry of Human Resources."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the SOCSO claim form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge SOCSO claim at Ministry of Human Resources and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "domestic-trade",
+      "name": "Ministry of Domestic Trade and Cost of Living",
+      "icon": "Receipt",
+      "description": "Domestic Trade and Cost of Living handles consumer complaints and price-control matters.",
+      "services": [
+        {
+          "name": "Consumer complaint",
+          "description": "A buyer files a consumer complaint Residents of Malaysia file this with Ministry of Domestic Trade and Cost of Living."
+        },
+        {
+          "name": "Price-tag inspection",
+          "description": "A shop asks about a price-tag inspection Residents of Malaysia file this with Ministry of Domestic Trade and Cost of Living."
+        },
+        {
+          "name": "Subsidy eligibility",
+          "description": "A household asks which cost-of-living subsidy list they are on Residents of Malaysia file this with Ministry of Domestic Trade and Cost of Living."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts Consumer complaint when the applicant lives outside the main city",
+        "A Price-tag inspection file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Subsidy eligibility after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Consumer complaint packet, matching the civil identity record.",
+        "Scan Price-tag inspection supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Consumer complaint",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A buyer files a consumer complaint Residents of Malaysia file this with Ministry of Domestic Trade and Cost of Living."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Consumer complaint form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Consumer complaint at Ministry of Domestic Trade and Cost of Living and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Ministry of Digital",
+      "icon": "Radio",
+      "description": "The Ministry of Digital runs the MyDigital ID and government digital services Residents of Malaysia use Ministry of Digital for this work.",
+      "services": [
+        {
+          "name": "MyDigital ID",
+          "description": "A resident activates MyDigital ID for government services Residents of Malaysia file this with Ministry of Digital."
+        },
+        {
+          "name": "MyGOV account",
+          "description": "A user opens the MyGOV account that reaches several agencies Residents of Malaysia file this with Ministry of Digital."
+        },
+        {
+          "name": "Digital service failure",
+          "description": "A resident reports a failed government digital service Residents of Malaysia file this with Ministry of Digital."
+        }
+      ],
+      "commonIssues": [
+        "In Malaysia, which counter accepts MyDigital ID when the applicant lives outside the main city",
+        "A MyGOV account file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Digital service failure after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the MyDigital ID packet, matching the civil identity record.",
+        "Scan MyGOV account supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "MyDigital ID",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident activates MyDigital ID for government services Residents of Malaysia file this with Ministry of Digital."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the MyDigital ID form must match the identity document Malaysia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge MyDigital ID at Ministry of Digital and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
